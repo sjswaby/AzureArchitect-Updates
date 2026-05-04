@@ -1,0 +1,17 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor scratch
+.vscode/
+.idea/
+*.swp
+
+# Local-only artefacts that should never be pushed.
+*.log
+.tmp/
+
+# Signing keys — defensive, in case anyone copies one in here by mistake.
+*.key
+*.key.pub
